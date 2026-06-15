@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"Wizzard"
+		]
+	},
+	"expect-desc": "Poskytuje pokročilé tvrdenia (assertions) pre moduly Lua"
+}
